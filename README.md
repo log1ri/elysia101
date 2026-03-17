@@ -1,7 +1,5 @@
 # Elysia with Bun runtime
 
-<img src="https://ap0nia.github.io/eden-query/assets/elysia_v.webp" alt="elysia">
-
 Simple REST API built with Elysia + Bun + SQLite.
 
 <p>
@@ -10,6 +8,8 @@ Simple REST API built with Elysia + Bun + SQLite.
 	<img src="https://img.shields.io/badge/SQLite-database-0ea5e9?style=for-the-badge" alt="SQLite" />
 	<img src="https://img.shields.io/badge/JWT-auth-f59e0b?style=for-the-badge" alt="JWT" />
 </p>
+
+<img src="https://ap0nia.github.io/eden-query/assets/elysia_v.webp" alt="elysia">
 
 ## Features
 
