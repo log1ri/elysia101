@@ -40,3 +40,13 @@ yarn-error.log*
 **/*.log
 package-lock.json
 **/*.bun
+
+# additional (bun/typescript/sqlite)
+dist/
+.env
+.env.*
+!.env.example
+
+*.db
+.idea/
+.vscode/
